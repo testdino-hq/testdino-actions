@@ -1,5 +1,5 @@
 name: 'TestDino Reporter'
-description: 'Deprecated: TestDino no longer accepts report uploads. Use the @testdino/playwright reporter instead.'
+description: 'Deprecated: the report upload this action runs is retired. Use the @testdino/playwright reporter instead.'
 author: 'TestDino'
 
 branding:
@@ -58,7 +58,7 @@ runs:
     - name: TestDino Reporter is deprecated
       shell: bash
       run: |
-        echo "::error title=TestDino Reporter is deprecated::No results were sent. TestDino no longer accepts report uploads. Use the @testdino/playwright reporter instead: https://docs.testdino.com/guides/playwright-github-actions"
+        echo "::error title=TestDino Reporter is deprecated::No results were sent. The report upload this action runs is retired. Use the @testdino/playwright reporter instead: https://docs.testdino.com/guides/playwright-github-actions"
         echo "To fix this workflow:"
         echo "  1. Run: npm install --save-dev @testdino/playwright"
         echo "  2. Add ['@testdino/playwright', { token: process.env.TESTDINO_TOKEN }] to the reporter list in your Playwright config"

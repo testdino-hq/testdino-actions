@@ -1,7 +1,7 @@
 # TestDino Reporter (deprecated)
 
 > [!WARNING]
-> This action no longer works. TestDino stopped accepting uploaded Playwright reports. Use the [`@testdino/playwright`](https://www.npmjs.com/package/@testdino/playwright) reporter, which streams results while your tests run.
+> This action no longer works. The `tdpw upload` command it runs is retired. Use the [`@testdino/playwright`](https://www.npmjs.com/package/@testdino/playwright) reporter, which streams results while your tests run. If you need to send results after the run, see [Send a finished report](https://docs.testdino.com/cli/testdino-playwright-nodejs#send-a-finished-report).
 
 Version 1 of this action can finish with a green step even though no results reach TestDino. Later versions stop with an error that explains how to switch.
 
